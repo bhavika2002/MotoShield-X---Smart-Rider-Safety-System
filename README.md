@@ -58,5 +58,5 @@ Future Enhancements
 •	UI dashboard
 •	Cloud integration
 Author
-Abhishek Kumar
+Bhavika Sharma
 MCA Graduate | AI & Computer Vision Enthusiast
